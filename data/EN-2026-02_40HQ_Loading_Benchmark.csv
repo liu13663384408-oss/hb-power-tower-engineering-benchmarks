@@ -1,0 +1,17 @@
+case_id,net_per_box_t,total_t,containers,bundles_per_box,total_bundles,payload_utilization,freight_index_vs_24t,feasibility
+C01,20,200,10,10,100,0.752,1.200,Always feasible
+C02,20,500,25,10,250,0.752,1.200,Always feasible
+C03,20,1000,50,10,500,0.752,1.200,Always feasible
+C04,20,2000,100,10,1000,0.752,1.200,Always feasible
+C05,22,200,10,11,110,0.828,1.095,Always feasible
+C06,22,500,23,11,253,0.828,1.095,Always feasible
+C07,22,1000,46,11,506,0.828,1.095,Always feasible
+C08,22,2000,91,11,1001,0.828,1.095,Always feasible
+C09,24,200,9,12,108,0.903,1.000,Planning value
+C10,24,500,21,12,252,0.903,1.000,Planning value
+C11,24,1000,42,12,504,0.903,1.000,Planning value
+C12,24,2000,84,12,1008,0.903,1.000,Planning value
+C13,26,200,8,14,112,0.978,0.929,Written confirmation required
+C14,26,500,20,14,280,0.978,0.929,Written confirmation required
+C15,26,1000,39,14,546,0.978,0.929,Written confirmation required
+C16,26,2000,77,14,1078,0.978,0.929,Written confirmation required

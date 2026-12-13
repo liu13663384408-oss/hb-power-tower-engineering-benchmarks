@@ -1,0 +1,13 @@
+case_id,tower_type,voltage_kv,height_m,steel_mass_t,surface_to_mass_m2_per_kg,zinc_iso85_kg,zinc_astm100_kg,total_iso_t,total_astm_t,note
+T01,Lattice,66,25,2.4,0.0340,49.5,58.3,2.4495,2.4583,Small angle sections
+T02,Lattice,110,30,3.8,0.0320,73.8,86.8,3.8738,3.8868,Medium angle sections
+T03,Lattice,230,35,5.9,0.0280,100.3,117.9,6.0003,6.0179,Mixed angle sections
+T04,Lattice,500,45,12.5,0.0240,182.1,214.2,12.6821,12.7142,Heavy angle sections
+T05,Lattice,750,60,28.0,0.0210,356.9,419.8,28.3569,28.4198,Large angle sections
+T06,Monopole,35,15,1.9,0.0180,20.8,24.4,1.9208,1.9244,Tube t=6mm
+T07,Monopole,110,30,4.6,0.0159,44.4,52.2,4.6444,4.6522,Tube t=8mm
+T08,Monopole,230,35,9.3,0.0127,71.7,84.3,9.3717,9.3843,Tube t=10mm
+T09,Tubular tower,220,40,14.0,0.0140,119.0,140.0,14.1190,14.1400,Tube t=12mm
+T10,Substation gantry,220,12,6.2,0.0260,97.8,115.1,6.2978,6.3151,Built-up beam
+T11,Telecom tower,110,60,8.5,0.0300,154.8,182.1,8.6548,8.6821,Four-leg
+T12,Guyed mast,110,80,7.0,0.0330,140.2,164.9,7.1402,7.1649,Site-specific

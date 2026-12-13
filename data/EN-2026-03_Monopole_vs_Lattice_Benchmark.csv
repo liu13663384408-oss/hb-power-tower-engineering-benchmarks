@@ -1,0 +1,6 @@
+case_id,voltage_kv,lattice_mass_t,monopole_mass_t,mass_ratio,lattice_base_area_m2,monopole_base_area_m2,land_saving_m2,steel_delta_t,foundation_delta_usd,break_even_land_usd_m2
+M01,110,3.8,4.6,1.21,30.3,0.64,29.7,0.8,3000,128
+M02,138,4.4,5.6,1.27,36.0,0.79,35.2,1.2,4000,148
+M03,230,5.9,9.3,1.58,49.0,1.33,47.7,3.4,8000,239
+M04,345,9.5,16.5,1.74,64.0,1.77,62.2,7.0,12000,306
+M05,500,12.5,24.0,1.92,81.0,2.27,78.7,11.5,18000,375

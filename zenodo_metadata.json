@@ -1,0 +1,3869 @@
+{
+  "schema": "hb-power-tower/zenodo-upload-map/1.1",
+  "generated": "2026-12-13",
+  "purpose": "One upload form per paper, twelve papers per release 4.0. Copy the form_fields into the Zenodo web form, or POST zenodo_api_metadata to the depositions API. The DOI remains PENDING_MINT until the first upload; no DOI is fabricated.",
+  "publisher": {
+    "name": "Hebei Huawo Steel Structure Co., Ltd.",
+    "department": "Engineering Department",
+    "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China",
+    "website": "https://transmission-towers.com"
+  },
+  "repository": {
+    "name": "hb-power-tower-engineering-benchmarks",
+    "url": "https://github.com/hb-power-tower/engineering-benchmarks",
+    "version": "4.0",
+    "license": "CC-BY-4.0"
+  },
+  "shared": {
+    "access_right": "open",
+    "license": "CC-BY-4.0",
+    "language": "eng",
+    "publication_date": "2026-12-12",
+    "funding": "None (self-funded)",
+    "conflict_of_interest": "The author is a tower manufacturer; the notes contain capability statements that are reproducible from the datasets."
+  },
+  "doi_placeholder": "TBD_MINTED_UPON_ZENODO_UPLOAD",
+  "records": [
+    {
+      "record_key": "EN-2026-01",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "500 kV Product Inspection versus IEC 60652 Load-Test Boundaries, and the Effect of ISO 1461 / ASTM A123 Zinc Mass on 7.85 g/cm3 Net Weight Settlement",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-11",
+      "version": "2.0",
+      "description": "A national-centre product inspection certificate to GB/T 2694-2018 is routinely presented, and sometimes accepted, as if it were an IEC 60652 full-scale load test. This note fixes the boundary of Product Inspection Certificate (2025) GuoJian(TieTa) No. 062 / Report W2025-T071, derives the zinc mass added by hot-dip galvanizing from first principles for ISO 1461:2022 and ASTM A123/A123M, and gives a reproducible settlement model for theoretical weight at 7.85 g/cm3, zinc gain and fastener spares. The reproducible zinc gain for typical angle sections is 1.0-3.7%, not the 3.0-4.5% that circulated in earlier drafts.",
+      "keywords": [
+        "transmission tower",
+        "lattice tower",
+        "tubular steel pole",
+        "galvanizing",
+        "ISO 1461",
+        "ASTM A123",
+        "net weight settlement",
+        "GB/T 2694-2018",
+        "product inspection"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-01_500kV_Product_Inspection_and_HDG_Zinc_Mass_on_785_Net_Weight.pdf",
+        "data/EN-2026-01_Tower_Weight_and_Zinc_Benchmark.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "500 kV Product Inspection versus IEC 60652 Load-Test Boundaries, and the Effect of ISO 1461 / ASTM A123 Zinc Mass on 7.85 g/cm3 Net Weight Settlement"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "A national-centre product inspection certificate to GB/T 2694-2018 is routinely presented, and sometimes accepted, as if it were an IEC 60652 full-scale load test. This note fixes the boundary of Product Inspection Certificate (2025) GuoJian(TieTa) No. 062 / Report W2025-T071, derives the zinc mass added by hot-dip galvanizing from first principles for ISO 1461:2022 and ASTM A123/A123M, and gives a reproducible settlement model for theoretical weight at 7.85 g/cm3, zinc gain and fastener spares. The reproducible zinc gain for typical angle sections is 1.0-3.7%, not the 3.0-4.5% that circulated in earlier drafts."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-11"
+        },
+        {
+          "field": "Keywords",
+          "value": "transmission tower; lattice tower; tubular steel pole; galvanizing; ISO 1461; ASTM A123; net weight settlement; GB/T 2694-2018; product inspection"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "2.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-01_500kV_Product_Inspection_and_HDG_Zinc_Mass_on_785_Net_Weight.pdf, data/EN-2026-01_Tower_Weight_and_Zinc_Benchmark.csv"
+        }
+      ],
+      "zenodo_api_metadata": {
+        "metadata": {
+          "upload_type": "publication",
+          "publication_type": "technicalnote",
+          "title": "500 kV Product Inspection versus IEC 60652 Load-Test Boundaries, and the Effect of ISO 1461 / ASTM A123 Zinc Mass on 7.85 g/cm3 Net Weight Settlement",
+          "creators": [
+            {
+              "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+              "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+            }
+          ],
+          "description": "A national-centre product inspection certificate to GB/T 2694-2018 is routinely presented, and sometimes accepted, as if it were an IEC 60652 full-scale load test. This note fixes the boundary of Product Inspection Certificate (2025) GuoJian(TieTa) No. 062 / Report W2025-T071, derives the zinc mass added by hot-dip galvanizing from first principles for ISO 1461:2022 and ASTM A123/A123M, and gives a reproducible settlement model for theoretical weight at 7.85 g/cm3, zinc gain and fastener spares. The reproducible zinc gain for typical angle sections is 1.0-3.7%, not the 3.0-4.5% that circulated in earlier drafts.",
+          "publication_date": "2026-12-11",
+          "keywords": [
+            "transmission tower",
+            "lattice tower",
+            "tubular steel pole",
+            "galvanizing",
+            "ISO 1461",
+            "ASTM A123",
+            "net weight settlement",
+            "GB/T 2694-2018",
+            "product inspection"
+          ],
+          "access_right": "open",
+          "license": "CC-BY-4.0",
+          "language": "eng",
+          "version": "2.0",
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+              "relation": "isSupplementTo",
+              "scheme": "url"
+            },
+            {
+              "identifier": "https://transmission-towers.com",
+              "relation": "isDocumentedBy",
+              "scheme": "url"
+            },
+            {
+              "identifier": "EN-2026-02",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-03",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-04",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-05",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-06",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-07",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-08",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-09",
+              "relation": "isPartOf",
+              "scheme": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record_key": "EN-2026-02",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "The 12 m Geometric Red Line and the 22-24 t Road-Axle Reality: A Reproducible Study of 40HQ Loading for Steel Transmission Towers",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-11",
+      "version": "1.0",
+      "description": "Export quotations for transmission towers frequently differ by four containers on a 1,000 t order. The gap is reproducible from two independent constraints: a hard geometric limit at 12.0 m, the internal length of a 40HQ, and a commercial planning value of 22-24 t of net steel per box, which is not a physical ceiling but a risk-adjusted default. The technical ceiling is about 26 t, bounded by container payload and by destination road limits. At 1,000 t, 46 versus 42 containers is the difference between 22 t and 24 t per box: an 8.7% freight swing from a two-tonne assumption.",
+      "keywords": [
+        "container loading",
+        "40HQ",
+        "overhead line",
+        "structural engineering",
+        "packing",
+        "freight index",
+        "axle load",
+        "export logistics"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-02_40HQ_12m_Geometric_Limit_and_22_24t_Axle_Load_Packing.pdf",
+        "data/EN-2026-02_40HQ_Loading_Benchmark.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "The 12 m Geometric Red Line and the 22-24 t Road-Axle Reality: A Reproducible Study of 40HQ Loading for Steel Transmission Towers"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Export quotations for transmission towers frequently differ by four containers on a 1,000 t order. The gap is reproducible from two independent constraints: a hard geometric limit at 12.0 m, the internal length of a 40HQ, and a commercial planning value of 22-24 t of net steel per box, which is not a physical ceiling but a risk-adjusted default. The technical ceiling is about 26 t, bounded by container payload and by destination road limits. At 1,000 t, 46 versus 42 containers is the difference between 22 t and 24 t per box: an 8.7% freight swing from a two-tonne assumption."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-11"
+        },
+        {
+          "field": "Keywords",
+          "value": "container loading; 40HQ; overhead line; structural engineering; packing; freight index; axle load; export logistics"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-02_40HQ_12m_Geometric_Limit_and_22_24t_Axle_Load_Packing.pdf, data/EN-2026-02_40HQ_Loading_Benchmark.csv"
+        }
+      ],
+      "zenodo_api_metadata": {
+        "metadata": {
+          "upload_type": "publication",
+          "publication_type": "technicalnote",
+          "title": "The 12 m Geometric Red Line and the 22-24 t Road-Axle Reality: A Reproducible Study of 40HQ Loading for Steel Transmission Towers",
+          "creators": [
+            {
+              "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+              "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+            }
+          ],
+          "description": "Export quotations for transmission towers frequently differ by four containers on a 1,000 t order. The gap is reproducible from two independent constraints: a hard geometric limit at 12.0 m, the internal length of a 40HQ, and a commercial planning value of 22-24 t of net steel per box, which is not a physical ceiling but a risk-adjusted default. The technical ceiling is about 26 t, bounded by container payload and by destination road limits. At 1,000 t, 46 versus 42 containers is the difference between 22 t and 24 t per box: an 8.7% freight swing from a two-tonne assumption.",
+          "publication_date": "2026-12-11",
+          "keywords": [
+            "container loading",
+            "40HQ",
+            "overhead line",
+            "structural engineering",
+            "packing",
+            "freight index",
+            "axle load",
+            "export logistics"
+          ],
+          "access_right": "open",
+          "license": "CC-BY-4.0",
+          "language": "eng",
+          "version": "1.0",
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+              "relation": "isSupplementTo",
+              "scheme": "url"
+            },
+            {
+              "identifier": "https://transmission-towers.com",
+              "relation": "isDocumentedBy",
+              "scheme": "url"
+            },
+            {
+              "identifier": "EN-2026-01",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-03",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-04",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-05",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-06",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-07",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-08",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-09",
+              "relation": "isPartOf",
+              "scheme": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record_key": "EN-2026-03",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Tubular Steel Monopole versus Lattice Tower at 110-230 kV: A Hand-Calculation Framework for Steel Mass and Corridor Footprint",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-11",
+      "version": "1.0",
+      "description": "The choice between a tubular steel monopole and a four-leg lattice tower is usually argued with two claims: the monopole uses more steel, and the monopole saves right-of-way. The first is often true; the second is mostly false. This note derives base moment from wind on conductors and structure, estimates steel mass from leg buckling for the lattice and from section modulus for the monopole, and separates permanent land at the tower from right-of-way width, which is governed by conductor swing. The monopole penalty grows from about 20% at 110 kV to more than 60% at 230 kV because its diameter is capped near 1.4 m by road transport.",
+      "keywords": [
+        "tubular steel pole",
+        "galvanizing",
+        "right-of-way",
+        "hand calculation",
+        "foundation",
+        "110 kV",
+        "230 kV"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-03_110_230kV_Tubular_Pole_vs_Lattice_Tower_Weight_and_ROW.pdf",
+        "data/EN-2026-03_Monopole_vs_Lattice_Benchmark.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Tubular Steel Monopole versus Lattice Tower at 110-230 kV: A Hand-Calculation Framework for Steel Mass and Corridor Footprint"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "The choice between a tubular steel monopole and a four-leg lattice tower is usually argued with two claims: the monopole uses more steel, and the monopole saves right-of-way. The first is often true; the second is mostly false. This note derives base moment from wind on conductors and structure, estimates steel mass from leg buckling for the lattice and from section modulus for the monopole, and separates permanent land at the tower from right-of-way width, which is governed by conductor swing. The monopole penalty grows from about 20% at 110 kV to more than 60% at 230 kV because its diameter is capped near 1.4 m by road transport."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-11"
+        },
+        {
+          "field": "Keywords",
+          "value": "tubular steel pole; galvanizing; right-of-way; hand calculation; foundation; 110 kV; 230 kV"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-03_110_230kV_Tubular_Pole_vs_Lattice_Tower_Weight_and_ROW.pdf, data/EN-2026-03_Monopole_vs_Lattice_Benchmark.csv"
+        }
+      ],
+      "zenodo_api_metadata": {
+        "metadata": {
+          "upload_type": "publication",
+          "publication_type": "technicalnote",
+          "title": "Tubular Steel Monopole versus Lattice Tower at 110-230 kV: A Hand-Calculation Framework for Steel Mass and Corridor Footprint",
+          "creators": [
+            {
+              "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+              "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+            }
+          ],
+          "description": "The choice between a tubular steel monopole and a four-leg lattice tower is usually argued with two claims: the monopole uses more steel, and the monopole saves right-of-way. The first is often true; the second is mostly false. This note derives base moment from wind on conductors and structure, estimates steel mass from leg buckling for the lattice and from section modulus for the monopole, and separates permanent land at the tower from right-of-way width, which is governed by conductor swing. The monopole penalty grows from about 20% at 110 kV to more than 60% at 230 kV because its diameter is capped near 1.4 m by road transport.",
+          "publication_date": "2026-12-11",
+          "keywords": [
+            "tubular steel pole",
+            "galvanizing",
+            "right-of-way",
+            "hand calculation",
+            "foundation",
+            "110 kV",
+            "230 kV"
+          ],
+          "access_right": "open",
+          "license": "CC-BY-4.0",
+          "language": "eng",
+          "version": "1.0",
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+              "relation": "isSupplementTo",
+              "scheme": "url"
+            },
+            {
+              "identifier": "https://transmission-towers.com",
+              "relation": "isDocumentedBy",
+              "scheme": "url"
+            },
+            {
+              "identifier": "EN-2026-01",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-02",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-04",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-05",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-06",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-07",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-08",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-09",
+              "relation": "isPartOf",
+              "scheme": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record_key": "EN-2026-04",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Hot-Dip Galvanized Transmission Towers in C4-C5 Coastal and Desert Environments: Coating Life, Duplex Systems and White-Rust Prevention during Sea Freight",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-11",
+      "version": "1.0",
+      "description": "One hot-dip galvanizing clause is routinely applied to two atmospheres that fail for opposite reasons: a dry, abrasive, high-UV desert (C4) and a warm, salt-laden, condensing coast (C5-M). The note maps ISO 9223 corrosivity to zinc first-year corrosion rates, compares ISO 1461:2022 with ASTM A123/A123M at the same coating, gives a first-order coating-life model with an explicit reserve (85 um average, 12 um reserve: 17-35 years at C4, 9-17 years at C5), sets out duplex build-ups with 160-240 um total paint DFT, and specifies passivation, ventilation and desiccant packing that keeps fresh zinc from developing white rust during 20-35 days in a sealed 40HQ.",
+      "keywords": [
+        "transmission tower",
+        "hot-dip galvanizing",
+        "ISO 1461",
+        "ASTM A123",
+        "ISO 9223",
+        "ISO 12944",
+        "C4",
+        "C5-M",
+        "duplex coating",
+        "white rust",
+        "40HQ"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-04_C4_C5_Coastal_Desert_HDG_Life_and_Anti_White_Rust_Packing.pdf",
+        "data/EN-2026-04_to_06_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Hot-Dip Galvanized Transmission Towers in C4-C5 Coastal and Desert Environments: Coating Life, Duplex Systems and White-Rust Prevention during Sea Freight"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "One hot-dip galvanizing clause is routinely applied to two atmospheres that fail for opposite reasons: a dry, abrasive, high-UV desert (C4) and a warm, salt-laden, condensing coast (C5-M). The note maps ISO 9223 corrosivity to zinc first-year corrosion rates, compares ISO 1461:2022 with ASTM A123/A123M at the same coating, gives a first-order coating-life model with an explicit reserve (85 um average, 12 um reserve: 17-35 years at C4, 9-17 years at C5), sets out duplex build-ups with 160-240 um total paint DFT, and specifies passivation, ventilation and desiccant packing that keeps fresh zinc from developing white rust during 20-35 days in a sealed 40HQ."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-11"
+        },
+        {
+          "field": "Keywords",
+          "value": "transmission tower; hot-dip galvanizing; ISO 1461; ASTM A123; ISO 9223; ISO 12944; C4; C5-M; duplex coating; white rust; 40HQ"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-04_C4_C5_Coastal_Desert_HDG_Life_and_Anti_White_Rust_Packing.pdf, data/EN-2026-04_to_06_dataset.csv"
+        }
+      ],
+      "zenodo_api_metadata": {
+        "metadata": {
+          "upload_type": "publication",
+          "publication_type": "technicalnote",
+          "title": "Hot-Dip Galvanized Transmission Towers in C4-C5 Coastal and Desert Environments: Coating Life, Duplex Systems and White-Rust Prevention during Sea Freight",
+          "creators": [
+            {
+              "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+              "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+            }
+          ],
+          "description": "One hot-dip galvanizing clause is routinely applied to two atmospheres that fail for opposite reasons: a dry, abrasive, high-UV desert (C4) and a warm, salt-laden, condensing coast (C5-M). The note maps ISO 9223 corrosivity to zinc first-year corrosion rates, compares ISO 1461:2022 with ASTM A123/A123M at the same coating, gives a first-order coating-life model with an explicit reserve (85 um average, 12 um reserve: 17-35 years at C4, 9-17 years at C5), sets out duplex build-ups with 160-240 um total paint DFT, and specifies passivation, ventilation and desiccant packing that keeps fresh zinc from developing white rust during 20-35 days in a sealed 40HQ.",
+          "publication_date": "2026-12-11",
+          "keywords": [
+            "transmission tower",
+            "hot-dip galvanizing",
+            "ISO 1461",
+            "ASTM A123",
+            "ISO 9223",
+            "ISO 12944",
+            "C4",
+            "C5-M",
+            "duplex coating",
+            "white rust",
+            "40HQ"
+          ],
+          "access_right": "open",
+          "license": "CC-BY-4.0",
+          "language": "eng",
+          "version": "1.0",
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+              "relation": "isSupplementTo",
+              "scheme": "url"
+            },
+            {
+              "identifier": "https://transmission-towers.com",
+              "relation": "isDocumentedBy",
+              "scheme": "url"
+            },
+            {
+              "identifier": "EN-2026-01",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-02",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-03",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-05",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-06",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-07",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-08",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-09",
+              "relation": "isPartOf",
+              "scheme": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record_key": "EN-2026-05",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "High-Strength Angle Steel for Typhoon and Seismic Transmission Towers: Material Selection, Hole Tolerance and Bolt-Locking Control",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-11",
+      "version": "1.0",
+      "description": "A steel grade name fixes chemistry but not the properties that decide whether a tower survives a 250 km/h gust or a low-cycle seismic event. The note compares Q355B/Q420B/Q460C with ASTM A572 Gr.50/Gr.65 and EN 10025-2/-4, sets acceptance values (Rm/ReH >= 1.20, elongation >= 20%, Charpy V-notch >= 27 J at the design service temperature and >= 40 J for critical tension members), and specifies CNC hole tolerance (+/-0.5 mm), member length (+/-2 mm) and bolt-locking methods ranked by reliability. It closes with a 12-item trial-assembly acceptance table that a factory and an EPC witness can both sign.",
+      "keywords": [
+        "transmission tower",
+        "Q355B",
+        "Q420B",
+        "Q460C",
+        "ASTM A572",
+        "Charpy V-notch",
+        "seismic",
+        "typhoon",
+        "bolt loosening",
+        "hole tolerance",
+        "trial assembly"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-05_Typhoon_Seismic_High_Strength_Angle_Steel_and_Bolt_Tolerances.pdf",
+        "data/EN-2026-04_to_06_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "High-Strength Angle Steel for Typhoon and Seismic Transmission Towers: Material Selection, Hole Tolerance and Bolt-Locking Control"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "A steel grade name fixes chemistry but not the properties that decide whether a tower survives a 250 km/h gust or a low-cycle seismic event. The note compares Q355B/Q420B/Q460C with ASTM A572 Gr.50/Gr.65 and EN 10025-2/-4, sets acceptance values (Rm/ReH >= 1.20, elongation >= 20%, Charpy V-notch >= 27 J at the design service temperature and >= 40 J for critical tension members), and specifies CNC hole tolerance (+/-0.5 mm), member length (+/-2 mm) and bolt-locking methods ranked by reliability. It closes with a 12-item trial-assembly acceptance table that a factory and an EPC witness can both sign."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-11"
+        },
+        {
+          "field": "Keywords",
+          "value": "transmission tower; Q355B; Q420B; Q460C; ASTM A572; Charpy V-notch; seismic; typhoon; bolt loosening; hole tolerance; trial assembly"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-05_Typhoon_Seismic_High_Strength_Angle_Steel_and_Bolt_Tolerances.pdf, data/EN-2026-04_to_06_dataset.csv"
+        }
+      ],
+      "zenodo_api_metadata": {
+        "metadata": {
+          "upload_type": "publication",
+          "publication_type": "technicalnote",
+          "title": "High-Strength Angle Steel for Typhoon and Seismic Transmission Towers: Material Selection, Hole Tolerance and Bolt-Locking Control",
+          "creators": [
+            {
+              "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+              "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+            }
+          ],
+          "description": "A steel grade name fixes chemistry but not the properties that decide whether a tower survives a 250 km/h gust or a low-cycle seismic event. The note compares Q355B/Q420B/Q460C with ASTM A572 Gr.50/Gr.65 and EN 10025-2/-4, sets acceptance values (Rm/ReH >= 1.20, elongation >= 20%, Charpy V-notch >= 27 J at the design service temperature and >= 40 J for critical tension members), and specifies CNC hole tolerance (+/-0.5 mm), member length (+/-2 mm) and bolt-locking methods ranked by reliability. It closes with a 12-item trial-assembly acceptance table that a factory and an EPC witness can both sign.",
+          "publication_date": "2026-12-11",
+          "keywords": [
+            "transmission tower",
+            "Q355B",
+            "Q420B",
+            "Q460C",
+            "ASTM A572",
+            "Charpy V-notch",
+            "seismic",
+            "typhoon",
+            "bolt loosening",
+            "hole tolerance",
+            "trial assembly"
+          ],
+          "access_right": "open",
+          "license": "CC-BY-4.0",
+          "language": "eng",
+          "version": "1.0",
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+              "relation": "isSupplementTo",
+              "scheme": "url"
+            },
+            {
+              "identifier": "https://transmission-towers.com",
+              "relation": "isDocumentedBy",
+              "scheme": "url"
+            },
+            {
+              "identifier": "EN-2026-01",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-02",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-03",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-04",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-06",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-07",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-08",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-09",
+              "relation": "isPartOf",
+              "scheme": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record_key": "EN-2026-06",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Reverse Engineering Ageing Transmission Towers without Drawings: Survey, Material Identification and Single-Tower Permanent Replacement Acceptance",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-11",
+      "version": "1.0",
+      "description": "Many ageing lines outside Europe and North America have no usable as-built drawings, yet a single failed tower must still be replaced to an interface nobody documented. The note sets out a seven-stage workflow: field survey (total station +/-2 mm, terrestrial LiDAR +/-2-5 mm, UAV photogrammetry +/-5-10 mm), member measurement and material identification, corrosion mapping and remaining-section assessment, load rating, interface control with a physical stub-bolt jig, replacement design, factory trial assembly and a 12-item acceptance protocol with the handover package that makes the replacement auditable.",
+      "keywords": [
+        "transmission tower",
+        "reverse engineering",
+        "as-built survey",
+        "replacement tower",
+        "LiDAR",
+        "photogrammetry",
+        "material identification",
+        "trial assembly",
+        "ageing grid"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-06_Legacy_Tower_Reverse_Engineering_and_Single_Tower_Trial_Assembly.pdf",
+        "data/EN-2026-04_to_06_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Reverse Engineering Ageing Transmission Towers without Drawings: Survey, Material Identification and Single-Tower Permanent Replacement Acceptance"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Many ageing lines outside Europe and North America have no usable as-built drawings, yet a single failed tower must still be replaced to an interface nobody documented. The note sets out a seven-stage workflow: field survey (total station +/-2 mm, terrestrial LiDAR +/-2-5 mm, UAV photogrammetry +/-5-10 mm), member measurement and material identification, corrosion mapping and remaining-section assessment, load rating, interface control with a physical stub-bolt jig, replacement design, factory trial assembly and a 12-item acceptance protocol with the handover package that makes the replacement auditable."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-11"
+        },
+        {
+          "field": "Keywords",
+          "value": "transmission tower; reverse engineering; as-built survey; replacement tower; LiDAR; photogrammetry; material identification; trial assembly; ageing grid"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-06_Legacy_Tower_Reverse_Engineering_and_Single_Tower_Trial_Assembly.pdf, data/EN-2026-04_to_06_dataset.csv"
+        }
+      ],
+      "zenodo_api_metadata": {
+        "metadata": {
+          "upload_type": "publication",
+          "publication_type": "technicalnote",
+          "title": "Reverse Engineering Ageing Transmission Towers without Drawings: Survey, Material Identification and Single-Tower Permanent Replacement Acceptance",
+          "creators": [
+            {
+              "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+              "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+            }
+          ],
+          "description": "Many ageing lines outside Europe and North America have no usable as-built drawings, yet a single failed tower must still be replaced to an interface nobody documented. The note sets out a seven-stage workflow: field survey (total station +/-2 mm, terrestrial LiDAR +/-2-5 mm, UAV photogrammetry +/-5-10 mm), member measurement and material identification, corrosion mapping and remaining-section assessment, load rating, interface control with a physical stub-bolt jig, replacement design, factory trial assembly and a 12-item acceptance protocol with the handover package that makes the replacement auditable.",
+          "publication_date": "2026-12-11",
+          "keywords": [
+            "transmission tower",
+            "reverse engineering",
+            "as-built survey",
+            "replacement tower",
+            "LiDAR",
+            "photogrammetry",
+            "material identification",
+            "trial assembly",
+            "ageing grid"
+          ],
+          "access_right": "open",
+          "license": "CC-BY-4.0",
+          "language": "eng",
+          "version": "1.0",
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+              "relation": "isSupplementTo",
+              "scheme": "url"
+            },
+            {
+              "identifier": "https://transmission-towers.com",
+              "relation": "isDocumentedBy",
+              "scheme": "url"
+            },
+            {
+              "identifier": "EN-2026-01",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-02",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-03",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-04",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-05",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-07",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-08",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-09",
+              "relation": "isPartOf",
+              "scheme": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record_key": "EN-2026-07",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Steel Selection, Weld Heat Input, and Low-Temperature Fastener Control for Transmission Towers in −40 °C Environments",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-12",
+      "version": "1.0",
+      "description": "A −40 °C design metal temperature turns steel selection, weld heat input and fastener toughness into a chain of explicit decisions instead of a grade name. The note tabulates the GB/T 1591 suffixes and their Charpy qualification temperatures, states the DMT Charpy protocol (27 J average, 20 J single, test location and orientation defined), brackets the heat-input window at 1.0–3.0 kJ/mm for FCAW and SMAW and 2.0–4.5 kJ/mm for SAW, gives preheat and interpass by thickness, and requires A320 L7 rather than A325 fasteners. It closes with the fabrication controls and a ten-question factory audit that a buyer can run without a laboratory.",
+      "keywords": [
+        "low-temperature steel",
+        "Charpy V-notch",
+        "Q355E",
+        "Q420E",
+        "weld heat input",
+        "HAZ toughness",
+        "ASTM A320 L7",
+        "transmission tower",
+        "−40 °C"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-07_Cold_Region_Minus40C_Charpy_Steel_Selection.pdf",
+        "data/EN-2026-07_to_09_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Steel Selection, Weld Heat Input, and Low-Temperature Fastener Control for Transmission Towers in −40 °C Environments"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "A −40 °C design metal temperature turns steel selection, weld heat input and fastener toughness into a chain of explicit decisions instead of a grade name. The note tabulates the GB/T 1591 suffixes and their Charpy qualification temperatures, states the DMT Charpy protocol (27 J average, 20 J single, test location and orientation defined), brackets the heat-input window at 1.0–3.0 kJ/mm for FCAW and SMAW and 2.0–4.5 kJ/mm for SAW, gives preheat and interpass by thickness, and requires A320 L7 rather than A325 fasteners. It closes with the fabrication controls and a ten-question factory audit that a buyer can run without a laboratory."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-12"
+        },
+        {
+          "field": "Keywords",
+          "value": "low-temperature steel; Charpy V-notch; Q355E; Q420E; weld heat input; HAZ toughness; ASTM A320 L7; transmission tower; −40 °C"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-07_Cold_Region_Minus40C_Charpy_Steel_Selection.pdf, data/EN-2026-07_to_09_dataset.csv"
+        }
+      ],
+      "zenodo_api_metadata": {
+        "metadata": {
+          "upload_type": "publication",
+          "publication_type": "technicalnote",
+          "title": "Steel Selection, Weld Heat Input, and Low-Temperature Fastener Control for Transmission Towers in −40 °C Environments",
+          "creators": [
+            {
+              "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+              "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+            }
+          ],
+          "description": "A −40 °C design metal temperature turns steel selection, weld heat input and fastener toughness into a chain of explicit decisions instead of a grade name. The note tabulates the GB/T 1591 suffixes and their Charpy qualification temperatures, states the DMT Charpy protocol (27 J average, 20 J single, test location and orientation defined), brackets the heat-input window at 1.0–3.0 kJ/mm for FCAW and SMAW and 2.0–4.5 kJ/mm for SAW, gives preheat and interpass by thickness, and requires A320 L7 rather than A325 fasteners. It closes with the fabrication controls and a ten-question factory audit that a buyer can run without a laboratory.",
+          "publication_date": "2026-12-12",
+          "keywords": [
+            "low-temperature steel",
+            "Charpy V-notch",
+            "Q355E",
+            "Q420E",
+            "weld heat input",
+            "HAZ toughness",
+            "ASTM A320 L7",
+            "transmission tower",
+            "−40 °C"
+          ],
+          "access_right": "open",
+          "license": "CC-BY-4.0",
+          "language": "eng",
+          "version": "1.0",
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+              "relation": "isSupplementTo",
+              "scheme": "url"
+            },
+            {
+              "identifier": "https://transmission-towers.com",
+              "relation": "isDocumentedBy",
+              "scheme": "url"
+            },
+            {
+              "identifier": "EN-2026-01",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-02",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-03",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-04",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-05",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-06",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-08",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-09",
+              "relation": "isPartOf",
+              "scheme": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record_key": "EN-2026-08",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "40HQ vs 40OT vs Breakbulk: A Comparative Logistics Model and Decision Tree for Transmission Tower Shipments",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-12",
+      "version": "1.0",
+      "description": "Forty-foot containers, forty-foot open tops and breakbulk are compared on nine criteria, and the conclusion is geometric rather than commercial: 12.03 m of internal length, 2.34 m of door width and 2.58 m of door height decide the case before freight does. The note builds a total logistics cost model, distinguishes the 26 t container rating from the 22–24 t planning payload, prices breakbulk at a 30–80% premium, and reduces the choice to a four-step decision tree with four worked scenarios.",
+      "keywords": [
+        "40HQ",
+        "40OT",
+        "breakbulk",
+        "container loading",
+        "packing",
+        "logistics cost",
+        "12.03 m limit",
+        "decision tree",
+        "transmission tower"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-08_40HQ_vs_40OT_vs_Breakbulk_Tower_Logistics_Comparison.pdf",
+        "data/EN-2026-07_to_09_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "40HQ vs 40OT vs Breakbulk: A Comparative Logistics Model and Decision Tree for Transmission Tower Shipments"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Forty-foot containers, forty-foot open tops and breakbulk are compared on nine criteria, and the conclusion is geometric rather than commercial: 12.03 m of internal length, 2.34 m of door width and 2.58 m of door height decide the case before freight does. The note builds a total logistics cost model, distinguishes the 26 t container rating from the 22–24 t planning payload, prices breakbulk at a 30–80% premium, and reduces the choice to a four-step decision tree with four worked scenarios."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-12"
+        },
+        {
+          "field": "Keywords",
+          "value": "40HQ; 40OT; breakbulk; container loading; packing; logistics cost; 12.03 m limit; decision tree; transmission tower"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-08_40HQ_vs_40OT_vs_Breakbulk_Tower_Logistics_Comparison.pdf, data/EN-2026-07_to_09_dataset.csv"
+        }
+      ],
+      "zenodo_api_metadata": {
+        "metadata": {
+          "upload_type": "publication",
+          "publication_type": "technicalnote",
+          "title": "40HQ vs 40OT vs Breakbulk: A Comparative Logistics Model and Decision Tree for Transmission Tower Shipments",
+          "creators": [
+            {
+              "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+              "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+            }
+          ],
+          "description": "Forty-foot containers, forty-foot open tops and breakbulk are compared on nine criteria, and the conclusion is geometric rather than commercial: 12.03 m of internal length, 2.34 m of door width and 2.58 m of door height decide the case before freight does. The note builds a total logistics cost model, distinguishes the 26 t container rating from the 22–24 t planning payload, prices breakbulk at a 30–80% premium, and reduces the choice to a four-step decision tree with four worked scenarios.",
+          "publication_date": "2026-12-12",
+          "keywords": [
+            "40HQ",
+            "40OT",
+            "breakbulk",
+            "container loading",
+            "packing",
+            "logistics cost",
+            "12.03 m limit",
+            "decision tree",
+            "transmission tower"
+          ],
+          "access_right": "open",
+          "license": "CC-BY-4.0",
+          "language": "eng",
+          "version": "1.0",
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+              "relation": "isSupplementTo",
+              "scheme": "url"
+            },
+            {
+              "identifier": "https://transmission-towers.com",
+              "relation": "isDocumentedBy",
+              "scheme": "url"
+            },
+            {
+              "identifier": "EN-2026-01",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-02",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-03",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-04",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-05",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-06",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-07",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-09",
+              "relation": "isPartOf",
+              "scheme": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record_key": "EN-2026-09",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Welding NDT and Distortion Control for Thick-Plate 500 kV Long-Span Towers and Substation Gantries",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-12",
+      "version": "1.0",
+      "description": "Long-span 500 kV towers and substation gantries concentrate the risk in few, large, highly restrained welds. The note covers 20–60 mm plate, Z-quality through-thickness properties, joint detail against lamellar tearing, the heat-input and hydrogen window, distortion mechanisms and pre-camber, an NDT plan with 24–48 h delayed inspection and PAUT above 30 mm, trial assembly, and the interface with galvanizing. It states its own certificate boundary: the product inspection certificate supports the fabrication system, not the project-specific design.",
+      "keywords": [
+        "500 kV",
+        "long-span tower",
+        "substation gantry",
+        "thick plate",
+        "NDT",
+        "PAUT",
+        "distortion",
+        "lamellar tearing",
+        "trial assembly"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-09_500kV_Crossing_and_Gantry_NDT_Welding_Distortion_Control.pdf",
+        "data/EN-2026-07_to_09_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Welding NDT and Distortion Control for Thick-Plate 500 kV Long-Span Towers and Substation Gantries"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Long-span 500 kV towers and substation gantries concentrate the risk in few, large, highly restrained welds. The note covers 20–60 mm plate, Z-quality through-thickness properties, joint detail against lamellar tearing, the heat-input and hydrogen window, distortion mechanisms and pre-camber, an NDT plan with 24–48 h delayed inspection and PAUT above 30 mm, trial assembly, and the interface with galvanizing. It states its own certificate boundary: the product inspection certificate supports the fabrication system, not the project-specific design."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-12"
+        },
+        {
+          "field": "Keywords",
+          "value": "500 kV; long-span tower; substation gantry; thick plate; NDT; PAUT; distortion; lamellar tearing; trial assembly"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-09_500kV_Crossing_and_Gantry_NDT_Welding_Distortion_Control.pdf, data/EN-2026-07_to_09_dataset.csv"
+        }
+      ],
+      "zenodo_api_metadata": {
+        "metadata": {
+          "upload_type": "publication",
+          "publication_type": "technicalnote",
+          "title": "Welding NDT and Distortion Control for Thick-Plate 500 kV Long-Span Towers and Substation Gantries",
+          "creators": [
+            {
+              "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+              "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+            }
+          ],
+          "description": "Long-span 500 kV towers and substation gantries concentrate the risk in few, large, highly restrained welds. The note covers 20–60 mm plate, Z-quality through-thickness properties, joint detail against lamellar tearing, the heat-input and hydrogen window, distortion mechanisms and pre-camber, an NDT plan with 24–48 h delayed inspection and PAUT above 30 mm, trial assembly, and the interface with galvanizing. It states its own certificate boundary: the product inspection certificate supports the fabrication system, not the project-specific design.",
+          "publication_date": "2026-12-12",
+          "keywords": [
+            "500 kV",
+            "long-span tower",
+            "substation gantry",
+            "thick plate",
+            "NDT",
+            "PAUT",
+            "distortion",
+            "lamellar tearing",
+            "trial assembly"
+          ],
+          "access_right": "open",
+          "license": "CC-BY-4.0",
+          "language": "eng",
+          "version": "1.0",
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+              "relation": "isSupplementTo",
+              "scheme": "url"
+            },
+            {
+              "identifier": "https://transmission-towers.com",
+              "relation": "isDocumentedBy",
+              "scheme": "url"
+            },
+            {
+              "identifier": "EN-2026-01",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-02",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-03",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-04",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-05",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-06",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-07",
+              "relation": "isPartOf",
+              "scheme": "other"
+            },
+            {
+              "identifier": "EN-2026-08",
+              "relation": "isPartOf",
+              "scheme": "other"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "record_key": "EN-2026-10",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Q420B / A572 Gr.65 Hydrogen Embrittlement and 8.8 versus 10.9 Bolt Torque for Hot-Dip Galvanized Transmission Towers",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-12",
+      "version": "1.0",
+      "description": "Q420B angle steel and 10.9 bolts are both high-strength steels, but they fail for different reasons. Q420B is a ferrite-pearlite structural steel with a 420 MPa yield; its fabrication risks are cold-bend cracking, weld HAZ hardening and lamellar tearing. A 10.9 bolt is a quenched-and-tempered fastener with a 1,000 MPa minimum tensile; its risk is hydrogen embrittlement from pickling and hot-dip galvanizing. The note separates the two failure modes, explains why 8.8 is the default for HDG lattice towers, and states the 10.9 process window: controlled pickling, a bake within 4 h at 200-230 degC for 4-8 h, a lot-release test, and a torque value verified on the actual lot by ISO 16047. It tabulates 8.8 versus 10.9 proof stress, 70% preload and torque for M16-M36, with K=0.22-0.28 as a planning band rather than a preload measurement.",
+      "keywords": [
+        "transmission tower",
+        "Q420B",
+        "A572 Gr.65",
+        "10.9 bolt",
+        "8.8 bolt",
+        "hydrogen embrittlement",
+        "hot-dip galvanizing",
+        "bolt torque",
+        "ISO 898-1",
+        "ISO 16047",
+        "baking",
+        "fastener"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-10_Q420B_Hydrogen_Embrittlement_and_8.8_vs_10.9_Bolt_Torque.pdf",
+        "data/EN-2026-10_to_12_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Q420B / A572 Gr.65 Hydrogen Embrittlement and 8.8 versus 10.9 Bolt Torque for Hot-Dip Galvanized Transmission Towers"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Q420B angle steel and 10.9 bolts are both high-strength steels, but they fail for different reasons. Q420B is a ferrite-pearlite structural steel with a 420 MPa yield; its fabrication risks are cold-bend cracking, weld HAZ hardening and lamellar tearing. A 10.9 bolt is a quenched-and-tempered fastener with a 1,000 MPa minimum tensile; its risk is hydrogen embrittlement from pickling and hot-dip galvanizing. The note separates the two failure modes, explains why 8.8 is the default for HDG lattice towers, and states the 10.9 process window: controlled pickling, a bake within 4 h at 200-230 degC for 4-8 h, a lot-release test, and a torque value verified on the actual lot by ISO 16047. It tabulates 8.8 versus 10.9 proof stress, 70% preload and torque for M16-M36, with K=0.22-0.28 as a planning band rather than a preload measurement."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-12"
+        },
+        {
+          "field": "Keywords",
+          "value": "transmission tower; Q420B; A572 Gr.65; 10.9 bolt; 8.8 bolt; hydrogen embrittlement; hot-dip galvanizing; bolt torque; ISO 898-1; ISO 16047; baking; fastener"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-10_Q420B_Hydrogen_Embrittlement_and_8.8_vs_10.9_Bolt_Torque.pdf, data/EN-2026-10_to_12_dataset.csv"
+        }
+      ]
+    },
+    {
+      "record_key": "EN-2026-11",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "+/-500 kV and +/-800 kV HVDC Towers versus 500 kV AC Towers: Geometry, Clearance, Load Cases and Tolerance",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-12",
+      "version": "1.0",
+      "description": "A +/-800 kV bipole tower is not a scaled 500 kV AC tower. It carries two poles, six-bundle conductors per pole, 9-12 m insulator strings and a wider cross-arm; its loads are dominated by conductor weight, ice, wind and unequal pole loading, and its clearance by DC pollution performance and ground-level field. The note compares 500 kV AC, +/-500 kV and +/-800 kV on unit weight, tower height, right-of-way, creepage distance, insulator string length and load cases, then sets the tolerance hierarchy that actually controls sag and clearance: cross-arm elevation +/-5 mm, base spread +/-1/1000 with a 10 mm cap, bolt-hole position +/-1.0 mm and tower-body twist 1/1000. A 0.1 degree error on a 15 m cross-arm moves the attachment by 26 mm, which is why an AC tolerance table cannot be applied to a DC tower and called equivalent.",
+      "keywords": [
+        "HVDC",
+        "+/-500 kV",
+        "+/-800 kV",
+        "500 kV AC",
+        "transmission tower",
+        "tower geometry",
+        "clearance",
+        "creepage distance",
+        "tower tolerance",
+        "cross-arm",
+        "insulator string",
+        "load case"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-11_HVDC_500_800kV_vs_500kV_AC_Tower_Tolerance.pdf",
+        "data/EN-2026-10_to_12_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "+/-500 kV and +/-800 kV HVDC Towers versus 500 kV AC Towers: Geometry, Clearance, Load Cases and Tolerance"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "A +/-800 kV bipole tower is not a scaled 500 kV AC tower. It carries two poles, six-bundle conductors per pole, 9-12 m insulator strings and a wider cross-arm; its loads are dominated by conductor weight, ice, wind and unequal pole loading, and its clearance by DC pollution performance and ground-level field. The note compares 500 kV AC, +/-500 kV and +/-800 kV on unit weight, tower height, right-of-way, creepage distance, insulator string length and load cases, then sets the tolerance hierarchy that actually controls sag and clearance: cross-arm elevation +/-5 mm, base spread +/-1/1000 with a 10 mm cap, bolt-hole position +/-1.0 mm and tower-body twist 1/1000. A 0.1 degree error on a 15 m cross-arm moves the attachment by 26 mm, which is why an AC tolerance table cannot be applied to a DC tower and called equivalent."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-12"
+        },
+        {
+          "field": "Keywords",
+          "value": "HVDC; +/-500 kV; +/-800 kV; 500 kV AC; transmission tower; tower geometry; clearance; creepage distance; tower tolerance; cross-arm; insulator string; load case"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-11_HVDC_500_800kV_vs_500kV_AC_Tower_Tolerance.pdf, data/EN-2026-10_to_12_dataset.csv"
+        }
+      ]
+    },
+    {
+      "record_key": "EN-2026-12",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Mountain and Swamp No-Road Logistics: Manual Carry, Helicopter Lift, Temporary Ropeway and Modular Packing for Transmission Towers",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-12",
+      "version": "1.0",
+      "description": "On a no-road site a 40 t tower becomes 400-800 individual carries, 20-40 helicopter sling loads, or a temporary ropeway that must be designed, installed and removed. The note sets the module weight and length from the weakest lift method, not the yard crane: 25 kg per person, 60 kg for two persons, 1.5-2.5 t for a medium-twin helicopter and 12 m if the module is to fit a 40HQ. It covers mountain and swamp access, helicopter lift planning (sling load, wind limit 8-10 m/s, 100-200 mm trial lift), temporary ropeway payload 200-500 kg, swamp bearing capacity 20-60 kPa, foundation options, and a packing matrix that keeps the module inside both the aircraft limit and the container envelope. A 2.8 t module against a 2.2 t site limit is a redesign with extra splices, not a packing problem.",
+      "keywords": [
+        "no-road logistics",
+        "mountain",
+        "swamp",
+        "helicopter lift",
+        "manual carry",
+        "temporary ropeway",
+        "modular packing",
+        "40HQ",
+        "transmission tower",
+        "foundation",
+        "bearing capacity",
+        "site access"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-12_Mountain_Swamp_No_Road_Helicopter_Modular_Packing.pdf",
+        "data/EN-2026-10_to_12_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Mountain and Swamp No-Road Logistics: Manual Carry, Helicopter Lift, Temporary Ropeway and Modular Packing for Transmission Towers"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "On a no-road site a 40 t tower becomes 400-800 individual carries, 20-40 helicopter sling loads, or a temporary ropeway that must be designed, installed and removed. The note sets the module weight and length from the weakest lift method, not the yard crane: 25 kg per person, 60 kg for two persons, 1.5-2.5 t for a medium-twin helicopter and 12 m if the module is to fit a 40HQ. It covers mountain and swamp access, helicopter lift planning (sling load, wind limit 8-10 m/s, 100-200 mm trial lift), temporary ropeway payload 200-500 kg, swamp bearing capacity 20-60 kPa, foundation options, and a packing matrix that keeps the module inside both the aircraft limit and the container envelope. A 2.8 t module against a 2.2 t site limit is a redesign with extra splices, not a packing problem."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-12"
+        },
+        {
+          "field": "Keywords",
+          "value": "no-road logistics; mountain; swamp; helicopter lift; manual carry; temporary ropeway; modular packing; 40HQ; transmission tower; foundation; bearing capacity; site access"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Related identifiers",
+          "value": "isSupplementTo: https://github.com/hb-power-tower/engineering-benchmarks; isDocumentedBy: https://transmission-towers.com; isPartOf: the other 11 EN-2026 records"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-12_Mountain_Swamp_No_Road_Helicopter_Modular_Packing.pdf, data/EN-2026-10_to_12_dataset.csv"
+        }
+      ]
+    },
+    {
+      "record_key": "EN-2026-13",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Tapered Polygonal Steel Monopoles (110-500 kV): 1.5D Slip-Joint Overlap, Ovality Control, Hot-Dip Galvanizing Clearance and 40HQ Telescopic Nesting",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-13",
+      "version": "1.0",
+      "description": "Quantifies radial slip-joint clearance, ovality allowance, zinc thickness accumulation, jacking force boundaries and 40HQ telescopic nesting geometry for 110-500 kV tapered polygonal steel monopoles.",
+      "keywords": [
+        "polygonal monopole",
+        "slip joint",
+        "1.5D overlap",
+        "ovality",
+        "galvanizing clearance",
+        "40HQ nesting",
+        "transmission pole"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-13_Polygonal_Monopole_Slip_Joint_Ovality.pdf",
+        "data/EN-2026-13_to_15_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-14",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-15",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-16",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-17",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-18",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Tapered Polygonal Steel Monopoles (110-500 kV): 1.5D Slip-Joint Overlap, Ovality Control, Hot-Dip Galvanizing Clearance and 40HQ Telescopic Nesting"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Quantifies radial slip-joint clearance, ovality allowance, zinc thickness accumulation, jacking force boundaries and 40HQ telescopic nesting geometry for 110-500 kV tapered polygonal steel monopoles."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-13"
+        },
+        {
+          "field": "Keywords",
+          "value": "polygonal monopole; slip joint; 1.5D overlap; ovality; galvanizing clearance; 40HQ nesting; transmission pole"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-13_Polygonal_Monopole_Slip_Joint_Ovality.pdf, data/EN-2026-13_to_15_dataset.csv"
+        }
+      ]
+    },
+    {
+      "record_key": "EN-2026-14",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Substation Gantry and Equipment Support Structures: Short-Circuit Dynamic Loads, Baseplate Rigidity and Anchor-Bolt Template Alignment",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-13",
+      "version": "1.0",
+      "description": "Provides engineering tolerances for substation gantry beams, short-circuit electromagnetic dynamic loads, anchor-bolt setting templates and shop trial-assembly verification for 110-500 kV switchyards and BESS yards.",
+      "keywords": [
+        "substation gantry",
+        "short-circuit dynamic load",
+        "anchor bolt alignment",
+        "baseplate",
+        "switchyard steel",
+        "BESS"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-14_Substation_Gantry_Short_Circuit_Anchor_Alignment.pdf",
+        "data/EN-2026-13_to_15_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-13",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-15",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-16",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-17",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-18",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Substation Gantry and Equipment Support Structures: Short-Circuit Dynamic Loads, Baseplate Rigidity and Anchor-Bolt Template Alignment"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Provides engineering tolerances for substation gantry beams, short-circuit electromagnetic dynamic loads, anchor-bolt setting templates and shop trial-assembly verification for 110-500 kV switchyards and BESS yards."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-13"
+        },
+        {
+          "field": "Keywords",
+          "value": "substation gantry; short-circuit dynamic load; anchor bolt alignment; baseplate; switchyard steel; BESS"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-14_Substation_Gantry_Short_Circuit_Anchor_Alignment.pdf, data/EN-2026-13_to_15_dataset.csv"
+        }
+      ]
+    },
+    {
+      "record_key": "EN-2026-15",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Embodied Carbon Accounting, EU CBAM Readiness and 50-Year Hot-Dip Galvanizing Lifecycle Engineering for Transmission Steel Structures",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-13",
+      "version": "1.0",
+      "description": "Establishes transparent CBAM data-collection templates for CN 7308 20 00 lattice towers and monopoles, separating verified mill/zinc process parameters from project-specific emissions requiring audited factory data, and compares 50-year HDG maintenance lifecycles.",
+      "keywords": [
+        "EU CBAM",
+        "CN 7308 20 00",
+        "embodied carbon",
+        "hot-dip galvanizing",
+        "50-year lifecycle",
+        "transmission tower"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-15_Embodied_Carbon_CBAM_50Yr_Galvanizing_Lifecycle.pdf",
+        "data/EN-2026-13_to_15_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-13",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-14",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-16",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-17",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-18",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Embodied Carbon Accounting, EU CBAM Readiness and 50-Year Hot-Dip Galvanizing Lifecycle Engineering for Transmission Steel Structures"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Establishes transparent CBAM data-collection templates for CN 7308 20 00 lattice towers and monopoles, separating verified mill/zinc process parameters from project-specific emissions requiring audited factory data, and compares 50-year HDG maintenance lifecycles."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-13"
+        },
+        {
+          "field": "Keywords",
+          "value": "EU CBAM; CN 7308 20 00; embodied carbon; hot-dip galvanizing; 50-year lifecycle; transmission tower"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-15_Embodied_Carbon_CBAM_50Yr_Galvanizing_Lifecycle.pdf, data/EN-2026-13_to_15_dataset.csv"
+        }
+      ]
+    },
+    {
+      "record_key": "EN-2026-16",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Cascade Failure Prevention in Typhoon, Cyclone and Heavy-Icing Corridors: Anti-Cascading Tension Towers and Broken-Conductor Load Boundaries",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-13",
+      "version": "1.0",
+      "description": "Defines longitudinal unbalanced load cases, anti-cascading dead-end spacing, member buckling checks and bolt-locking verification for overhead transmission corridors exposed to Category 4-5 cyclones and heavy radial icing.",
+      "keywords": [
+        "cascade failure",
+        "typhoon",
+        "heavy icing",
+        "anti-cascading tower",
+        "broken conductor",
+        "grid resilience"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-16_Typhoon_Cyclone_and_Heavy_Icing_Cascade_Prevention.pdf",
+        "data/EN-2026-16_to_18_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-13",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-14",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-15",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-17",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-18",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Cascade Failure Prevention in Typhoon, Cyclone and Heavy-Icing Corridors: Anti-Cascading Tension Towers and Broken-Conductor Load Boundaries"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Defines longitudinal unbalanced load cases, anti-cascading dead-end spacing, member buckling checks and bolt-locking verification for overhead transmission corridors exposed to Category 4-5 cyclones and heavy radial icing."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-13"
+        },
+        {
+          "field": "Keywords",
+          "value": "cascade failure; typhoon; heavy icing; anti-cascading tower; broken conductor; grid resilience"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-16_Typhoon_Cyclone_and_Heavy_Icing_Cascade_Prevention.pdf, data/EN-2026-16_to_18_dataset.csv"
+        }
+      ]
+    },
+    {
+      "record_key": "EN-2026-17",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "High-Altitude Mining Private Transmission Lines (110-220 kV): Air-Density Insulation Correction, Modular Helicopter Transport and Remote-Site Erection",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-13",
+      "version": "1.0",
+      "description": "Addresses 2,500-5,000 m altitude air-density insulation clearance corrections, cold-region toughness, modular splice weights and logistics constraints for private mining power lines in Andean, Central Asian and African corridors.",
+      "keywords": [
+        "high altitude",
+        "mining transmission line",
+        "110-220 kV",
+        "insulation correction",
+        "modular transport",
+        "remote erection"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-17_High_Altitude_Mining_110_220kV_Private_Line_Towers.pdf",
+        "data/EN-2026-16_to_18_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-13",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-14",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-15",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-16",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-18",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "High-Altitude Mining Private Transmission Lines (110-220 kV): Air-Density Insulation Correction, Modular Helicopter Transport and Remote-Site Erection"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Addresses 2,500-5,000 m altitude air-density insulation clearance corrections, cold-region toughness, modular splice weights and logistics constraints for private mining power lines in Andean, Central Asian and African corridors."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-13"
+        },
+        {
+          "field": "Keywords",
+          "value": "high altitude; mining transmission line; 110-220 kV; insulation correction; modular transport; remote erection"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-17_High_Altitude_Mining_110_220kV_Private_Line_Towers.pdf, data/EN-2026-16_to_18_dataset.csv"
+        }
+      ]
+    },
+    {
+      "record_key": "EN-2026-18",
+      "upload_type": "publication",
+      "publication_type": "technicalnote",
+      "title": "Lattice Tower Leg Reinforcement and HTLS Reconductoring: Capacity-Upgrade Boundaries, Bolt-Shear Checks and Foundation Verification",
+      "creators": [
+        {
+          "name": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department",
+          "affiliation": "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+        }
+      ],
+      "publication_date": "2026-12-13",
+      "version": "1.0",
+      "description": "Sets engineering go/no-go boundaries for upgrading existing lattice lines with HTLS conductors, leg-angle parallel reinforcement, foundation uplift checks and field dimensional verification.",
+      "keywords": [
+        "reconductoring",
+        "HTLS",
+        "leg reinforcement",
+        "lattice tower upgrade",
+        "grid modernization",
+        "bolt shear"
+      ],
+      "license": "CC-BY-4.0",
+      "language": "eng",
+      "files": [
+        "papers/EN-2026-18_Lattice_Tower_Leg_Reinforcement_and_Reconductoring.pdf",
+        "data/EN-2026-16_to_18_dataset.csv"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/hb-power-tower/engineering-benchmarks",
+          "relation": "isSupplementTo",
+          "scheme": "url",
+          "resource_type": "software"
+        },
+        {
+          "identifier": "https://transmission-towers.com",
+          "relation": "isDocumentedBy",
+          "scheme": "url",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-01",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-02",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-03",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-04",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-05",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-06",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-07",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-08",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-09",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-10",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-11",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-12",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-13",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-14",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-15",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-16",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        },
+        {
+          "identifier": "EN-2026-17",
+          "relation": "isPartOf",
+          "scheme": "other",
+          "resource_type": "publication-technicalnote"
+        }
+      ],
+      "form_fields": [
+        {
+          "field": "Upload type",
+          "value": "Publication / Technical note"
+        },
+        {
+          "field": "Title",
+          "value": "Lattice Tower Leg Reinforcement and HTLS Reconductoring: Capacity-Upgrade Boundaries, Bolt-Shear Checks and Foundation Verification"
+        },
+        {
+          "field": "Authors",
+          "value": "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+        },
+        {
+          "field": "Description",
+          "value": "Sets engineering go/no-go boundaries for upgrading existing lattice lines with HTLS conductors, leg-angle parallel reinforcement, foundation uplift checks and field dimensional verification."
+        },
+        {
+          "field": "Publication date",
+          "value": "2026-12-13"
+        },
+        {
+          "field": "Keywords",
+          "value": "reconductoring; HTLS; leg reinforcement; lattice tower upgrade; grid modernization; bolt shear"
+        },
+        {
+          "field": "License",
+          "value": "CC-BY-4.0"
+        },
+        {
+          "field": "Language",
+          "value": "English"
+        },
+        {
+          "field": "Version",
+          "value": "1.0"
+        },
+        {
+          "field": "Funding",
+          "value": "None (self-funded)"
+        },
+        {
+          "field": "Files",
+          "value": "papers/EN-2026-18_Lattice_Tower_Leg_Reinforcement_and_Reconductoring.pdf, data/EN-2026-16_to_18_dataset.csv"
+        }
+      ]
+    }
+  ],
+  "release_version": "6.0"
+}

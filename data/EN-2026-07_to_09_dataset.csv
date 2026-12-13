@@ -1,0 +1,54 @@
+﻿note_id,clause,parameter,value,unit,condition,notes,source
+EN-2026-07,2.1,Grade suffix,Q355D,grade,Charpy qualified at -20 °C,Not a -40 °C guarantee; use Q355E or supplemental test,GB/T 1591-2018
+EN-2026-07,2.1,Grade suffix,Q355E,grade,Charpy qualified at -40 °C,Base option for DMT -40 °C,GB/T 1591-2018
+EN-2026-07,2.1,Grade suffix,Q420E,grade,Charpy qualified at -40 °C,Higher-strength option; weldability to be qualified,GB/T 1591-2018
+EN-2026-07,2.1,Grade suffix,Q460E,grade,Charpy qualified at -40 °C,Only where design requires; PQR mandatory,GB/T 1591-2018
+EN-2026-07,3.1,Charpy specimen,10 x 10 x 55,mm,"V-notch, 3 specimens per temperature",ISO 148-1 / GB/T 229,Test standard
+EN-2026-07,3.2,Charpy average,27,J,At DMT -40 °C,Proposed acceptance; project may require higher,Tender clarification
+EN-2026-07,3.2,Charpy single,20,J,At DMT -40 °C,Proposed minimum single value,Tender clarification
+EN-2026-07,3.2,Lateral expansion,0.5,mm,At DMT,"Informative, not a substitute for energy",ISO 148-1
+EN-2026-07,3.2,Shear fracture,50,%,At DMT,Informative transition index,ISO 148-1
+EN-2026-07,4.2,Heat input FCAW/SMAW,1.0-3.0,kJ/mm,Production range must be bracketed by PQR,Q = 60*U*I/v,Qualified range governs
+EN-2026-07,4.2,Heat input SAW,2.0-4.5,kJ/mm,Production range must be bracketed by PQR,Q = 60*U*I/v,Qualified range governs
+EN-2026-07,4.3,Preheat t>=25 mm,80-120,°C,Ambient <5 °C or thick section,Measured 50 mm from weld toe,PQR governs
+EN-2026-07,4.3,Preheat Q420/Q460 t>=30 mm,100-150,°C,Higher-strength thick section,Soak time per thickness,PQR governs
+EN-2026-07,4.3,Interpass Q355,250,°C,Maximum,Contact thermometer before each pass,PQR governs
+EN-2026-07,4.3,Interpass Q420/Q460,200,°C,Maximum,Contact thermometer before each pass,PQR governs
+EN-2026-07,5.1,Low-temperature bolt,ASTM A320 L7/L7M,grade,Charpy tested at DMT,Alternative: 8.8 with supplemental Charpy,Project specification
+EN-2026-07,5.1,Standard bolt,ISO 898-1 8.8,grade,Not impact-tested at -40 °C by default,Use only with supplemental test or low-temp grade,Project specification
+EN-2026-07,6,NDT UT butt welds,20,%,Plus 100% of critical splices,GB/T 11345 / GB/T 29712 level 2,Project may require 100%
+EN-2026-07,6,NDT MT node fillets,100,%,Leg-to-brace joints,GB/T 15822,Project may require more
+EN-2026-07,6,Galvanizing average,85,µm,"ISO 1461, steel >6 mm",Local minimum 70 µm,ISO 1461:2022
+EN-2026-07,6,Galvanizing average,100,µm,"ASTM A123, steel >=6.4 mm",Local minimum 86 µm,ASTM A123
+EN-2026-08,1.1,40HQ internal length,12.03,m,Typical,Verify carrier specification,ISO 668
+EN-2026-08,1.1,40HQ door width,2.34,m,Typical,Verify carrier specification,ISO 668
+EN-2026-08,1.1,40HQ door height,2.58,m,Typical,Verify carrier specification,ISO 668
+EN-2026-08,1.1,40HQ internal height,2.69,m,Typical,Verify carrier specification,ISO 668
+EN-2026-08,1.1,40OT internal height,2.34,m,Typical,Open top; tarp,ISO 668
+EN-2026-08,1.1,40OT door height,2.28,m,Typical,Verify carrier specification,ISO 668
+EN-2026-08,1.1,Planning payload,22-24,t,Net steel per 40HQ/40OT,Road limit at both ends governs,SSOT v2.0
+EN-2026-08,1.1,Maximum payload with written approval,26,t,Carrier and road authority confirmation required,Do not overload,SSOT v2.0
+EN-2026-08,2,Total logistics cost,C_total,index,"C_pack + C_inland,o + C_port,o + C_ocean + C_port,d + C_inland,d + C_handling + C_damage + C_delay",Same scope for all modes,Planning model
+EN-2026-08,2.1,40OT cost premium,10-25,%,Versus 40HQ on same lane,"Illustrative, not a quotation",Planning model
+EN-2026-08,2.1,Breakbulk cost premium,30-80,%,Versus 40HQ on same lane,"Illustrative, not a quotation",Planning model
+EN-2026-08,4,Length threshold,12.03,m,"Above this, breakbulk or design-approved splice",Hard limit for 40HQ/40OT,ISO 668
+EN-2026-08,4,40HQ height threshold,2.58,m,Door height,"Above this, 40OT or disassembly",ISO 668
+EN-2026-08,4,40OT height threshold,2.28,m,Door height,"Above this, breakbulk or disassembly",ISO 668
+EN-2026-08,5.3,750 kV long-span case,13.5,m,Longest member,Exceeds 12.03 m; breakbulk or splice,Worked scenario
+EN-2026-08,5.4,Gantry case,6,m,Assembled height,Exceeds container envelope; disassemble,Worked scenario
+EN-2026-08,6.1,Bundle weight,2-3,t,Crane handling,Two lifting points,Packing rule
+EN-2026-08,6.1,Desiccant baseline,1,kg/10 m³,Container volume,Increase for humid voyages,Packing rule
+EN-2026-09,2.1,Through-thickness grade,Z25/Z35,grade,Restrained joints,S <=0.010% for Z-quality,Project specification
+EN-2026-09,2.1,Plate UT,100,%,Z-quality plate,No internal laminations,Project specification
+EN-2026-09,3.2,Heat input FCAW,1.0-3.0,kJ/mm,Thick-plate Q355/Q420,Q = 60*U*I/v,PQR governs
+EN-2026-09,3.2,Heat input SAW,2.0-4.5,kJ/mm,Thick-plate Q355/Q420,Q = 60*U*I/v,PQR governs
+EN-2026-09,3.3,Preheat 40-60 mm,100-150,°C,Thick joint,Measure 50 mm from toe,PQR governs
+EN-2026-09,3.3,Interpass Q420/Q460,200,°C,Maximum,Contact thermometer,PQR governs
+EN-2026-09,3.4,Delayed NDT,24-48,h,Thick restrained joints,After welding,PQR / project specification
+EN-2026-09,5.1,UT butt welds,100,%,Full-penetration butt,GB/T 11345 / GB/T 29712 level 2,Project may be stricter
+EN-2026-09,5.1,PAUT,Recommended,method,T > 30 mm or access-limited node,Written procedure and qualified personnel,Project specification
+EN-2026-09,5.1,MT fillet welds,100,%,Diaphragm/stiffener,GB/T 15822,Project may require more
+EN-2026-09,5.2,Visual acceptance,ISO 5817 B,level,Or project-specified level,Visual 100%,ISO 5817:2023
+EN-2026-09,5.2,UT acceptance,GB/T 29712 level 2,level,Or project-specified level,PAUT same acceptance,Project specification
+EN-2026-09,6.3,Trial assembly fit,Drift pin,criterion,No forced fit; no reaming,One per tower type,GB/T 2694-2018
+EN-2026-09,7,Galvanizing bath,445-465,°C,Zinc bath temperature,Vent and drain holes required,ISO 1461

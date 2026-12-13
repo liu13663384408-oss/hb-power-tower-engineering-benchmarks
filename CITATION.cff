@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use these benchmarks in a specification, a paper or a tender, cite this record."
+type: dataset
+title: "HB Power Tower — Open Transmission Tower Benchmarks (EN-2026-01 to EN-2026-18): 18 Reproducible Technical Notes and 8 Companion CSV Datasets for Steel Transmission Towers, Monopoles and Substation Gantries"
+abstract: >-
+  Eighteen reproducible engineering notes (EN-2026-01 through EN-2026-18) with eight companion
+  CSV benchmark datasets (327 data rows) published by Hebei Huawo Steel Structure
+  Co., Ltd. (HB Power Tower). Coverage spans zinc coating mass and C4/C5-M corrosion life,
+  40HQ/40OT/breakbulk logistics, 110-230 kV monopole vs lattice trade-offs, typhoon/seismic
+  angle steel, reverse engineering, -40 degC Charpy steel, 500 kV thick-plate NDT, Q420B and
+  10.9 bolt hydrogen embrittlement, +/-500-800 kV HVDC tolerances, mountain/swamp no-road
+  helicopter logistics, 110-500 kV polygonal monopole 1.5D slip-joint ovality and nesting,
+  substation gantry short-circuit dynamic loads, EU CBAM and 50-year galvanizing lifecycle
+  accounting, typhoon/heavy-icing cascade prevention, high-altitude mining private lines,
+  and lattice tower leg reinforcement for HTLS reconductoring.
+authors:
+  - name: "Hebei Huawo Steel Structure Co., Ltd. - Engineering Department"
+    affiliation: "Dongzaoke, Guangchuan Town, Jingxian County, Hengshui, Hebei, China"
+    website: "https://transmission-towers.com"
+version: "6.0"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+repository-code: "https://github.com/hb-power-tower/engineering-benchmarks"
+url: "https://transmission-towers.com"
+keywords:
+  - "transmission tower"
+  - "lattice tower"
+  - "polygonal steel monopole"
+  - "substation gantry"
+  - "ISO 1461"
+  - "ASTM A123"
+  - "40HQ container loading"
+  - "EU CBAM"
+  - "HVDC"
+  - "cascade failure prevention"
+  - "high-altitude mining line"
+  - "HTLS reconductoring"
+  - "open engineering data"

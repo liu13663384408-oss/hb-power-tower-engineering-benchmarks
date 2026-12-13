@@ -1,0 +1,86 @@
+﻿group,item_id,parameter,value,unit,condition,source,notes
+CORROSION,COR-ZN-C1,zinc first-year corrosion rate,<=0.1,um/a,ISO 9223 category C1,ISO 9223:2012,design range; site coupon data preferred
+CORROSION,COR-ST-C1,steel first-year corrosion rate,<=1.3,um/a,ISO 9223 category C1,ISO 9223:2012,reference for uncoated steel
+CORROSION,COR-ZN-C2,zinc first-year corrosion rate,0.1-0.7,um/a,ISO 9223 category C2,ISO 9223:2012,design range; site coupon data preferred
+CORROSION,COR-ST-C2,steel first-year corrosion rate,1.3-25,um/a,ISO 9223 category C2,ISO 9223:2012,reference for uncoated steel
+CORROSION,COR-ZN-C3,zinc first-year corrosion rate,0.7-2.1,um/a,ISO 9223 category C3,ISO 9223:2012,design range; site coupon data preferred
+CORROSION,COR-ST-C3,steel first-year corrosion rate,25-50,um/a,ISO 9223 category C3,ISO 9223:2012,reference for uncoated steel
+CORROSION,COR-ZN-C4,zinc first-year corrosion rate,2.1-4.2,um/a,ISO 9223 category C4,ISO 9223:2012,design range; site coupon data preferred
+CORROSION,COR-ST-C4,steel first-year corrosion rate,50-80,um/a,ISO 9223 category C4,ISO 9223:2012,reference for uncoated steel
+CORROSION,COR-ZN-C5,zinc first-year corrosion rate,4.2-8.4,um/a,ISO 9223 category C5,ISO 9223:2012,design range; site coupon data preferred
+CORROSION,COR-ST-C5,steel first-year corrosion rate,80-200,um/a,ISO 9223 category C5,ISO 9223:2012,reference for uncoated steel
+CORROSION,COR-ZN-CX,zinc first-year corrosion rate,8.4-25,um/a,ISO 9223 category CX,ISO 9223:2012,design range; site coupon data preferred
+CORROSION,COR-ST-CX,steel first-year corrosion rate,200-700,um/a,ISO 9223 category CX,ISO 9223:2012,reference for uncoated steel
+CORROSION,COAT-ISO1461,hot-dip galvanizing thickness,85,um,steel >=6 mm,ISO 1461:2022,average minimum; local minimum 70 um; mass 610 g/m2
+CORROSION,COAT-ISO1461,hot-dip galvanizing thickness,70,um,steel 3-6 mm,ISO 1461:2022,average minimum; local minimum 55 um; mass 505 g/m2
+CORROSION,COAT-ISO1461,hot-dip galvanizing thickness,55,um,steel 1.5-3 mm,ISO 1461:2022,average minimum; local minimum 45 um; mass 395 g/m2
+CORROSION,COAT-ASTM-A123,hot-dip galvanizing thickness,100,um,steel >=6.4 mm,ASTM A123/A123M,average minimum; local minimum 86 um is a single-spot value; mass 705 g/m2
+CORROSION,COAT-ASTM-A123,hot-dip galvanizing thickness,75,um,steel 3.2-6.4 mm,ASTM A123/A123M,average minimum; local minimum 65 um is a single-spot value; mass 530 g/m2
+CORROSION,LIFE-85-C3,indicative standalone zinc life,35-104,years,85 um average less 12 um reserve; C3,EN-2026-04 first-order model,screening estimate only; not a warranty
+CORROSION,LIFE-85-C4,indicative standalone zinc life,17-35,years,85 um average less 12 um reserve; C4,EN-2026-04 first-order model,screening estimate only; not a warranty
+CORROSION,LIFE-85-C5,indicative standalone zinc life,9-17,years,85 um average less 12 um reserve; C5,EN-2026-04 first-order model,screening estimate only; not a warranty
+CORROSION,LIFE-85-CX,indicative standalone zinc life,3-9,years,85 um average less 12 um reserve; CX,EN-2026-04 first-order model,screening estimate only; not a warranty
+CORROSION,DUP-SYN,duplex synergy factor,1.2-2.5,factor,zinc plus paint system,ISO 12944-5,total life may exceed the sum of individual lives
+CORROSION,WR-DESICCANT,desiccant dosage,0.5-1.0,kg per 10 m3,30-day voyage,EN-2026-04 engineering practice,verify with desiccant supplier; record bags and indicator cards
+CORROSION,WR-DELTA-T,steel temperature above dew point at loading,3,degC,container loading,EN-2026-04 engineering practice,prevents condensation on cold steel
+CORROSION,WR-VENT,ventilation,breathable,-,packed bundles,EN-2026-04 engineering practice,no sealed plastic wrap on fresh zinc
+STEEL,MAT-Q355B-Y,yield strength,355,MPa,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q355B-T,tensile strength,470-630,MPa,thickness <=16 mm,GB/T 1591,minimum range
+STEEL,MAT-Q355B-A,elongation,22,%,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q355B-CVN,Charpy V-notch energy,27,J,test temperature +20 C,GB/T 1591,quality class minimum; project may require 40 J
+STEEL,MAT-Q355C-Y,yield strength,355,MPa,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q355C-T,tensile strength,470-630,MPa,thickness <=16 mm,GB/T 1591,minimum range
+STEEL,MAT-Q355C-A,elongation,22,%,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q355C-CVN,Charpy V-notch energy,27,J,test temperature 0 C,GB/T 1591,quality class minimum; project may require 40 J
+STEEL,MAT-Q355D-Y,yield strength,355,MPa,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q355D-T,tensile strength,470-630,MPa,thickness <=16 mm,GB/T 1591,minimum range
+STEEL,MAT-Q355D-A,elongation,22,%,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q355D-CVN,Charpy V-notch energy,27,J,test temperature -20 C,GB/T 1591,quality class minimum; project may require 40 J
+STEEL,MAT-Q420B-Y,yield strength,420,MPa,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q420B-T,tensile strength,520-680,MPa,thickness <=16 mm,GB/T 1591,minimum range
+STEEL,MAT-Q420B-A,elongation,19,%,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q420B-CVN,Charpy V-notch energy,27,J,test temperature +20 C,GB/T 1591,quality class minimum; project may require 40 J
+STEEL,MAT-Q420C-Y,yield strength,420,MPa,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q420C-T,tensile strength,520-680,MPa,thickness <=16 mm,GB/T 1591,minimum range
+STEEL,MAT-Q420C-A,elongation,19,%,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q420C-CVN,Charpy V-notch energy,27,J,test temperature 0 C,GB/T 1591,quality class minimum; project may require 40 J
+STEEL,MAT-Q460C-Y,yield strength,460,MPa,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q460C-T,tensile strength,550-720,MPa,thickness <=16 mm,GB/T 1591,minimum range
+STEEL,MAT-Q460C-A,elongation,17,%,thickness <=16 mm,GB/T 1591,minimum
+STEEL,MAT-Q460C-CVN,Charpy V-notch energy,27,J,test temperature 0 C,GB/T 1591,quality class minimum; project may require 40 J
+STEEL,MAT-A572-Gr50-Y,yield strength,345,MPa,thickness <=16 mm,ASTM A572,minimum
+STEEL,MAT-A572-Gr50-T,tensile strength,450,MPa,thickness <=16 mm,ASTM A572,minimum range
+STEEL,MAT-A572-Gr50-A,elongation,18,%,thickness <=16 mm,ASTM A572,minimum
+STEEL,MAT-A572-Gr50-CVN,Charpy V-notch energy,project,J,test temperature project C,ASTM A572,quality class minimum; project may require 40 J
+STEEL,MAT-A572-Gr65-Y,yield strength,450,MPa,thickness <=16 mm,ASTM A572,minimum
+STEEL,MAT-A572-Gr65-T,tensile strength,550,MPa,thickness <=16 mm,ASTM A572,minimum range
+STEEL,MAT-A572-Gr65-A,elongation,17,%,thickness <=16 mm,ASTM A572,minimum
+STEEL,MAT-A572-Gr65-CVN,Charpy V-notch energy,project,J,test temperature project C,ASTM A572,quality class minimum; project may require 40 J
+STEEL,MAT-S355J2-Y,yield strength,355,MPa,thickness <=16 mm,EN 10025-2,minimum
+STEEL,MAT-S355J2-T,tensile strength,470-630,MPa,thickness <=16 mm,EN 10025-2,minimum range
+STEEL,MAT-S355J2-A,elongation,22,%,thickness <=16 mm,EN 10025-2,minimum
+STEEL,MAT-S355J2-CVN,Charpy V-notch energy,27,J,test temperature -20 C,EN 10025-2,quality class minimum; project may require 40 J
+STEEL,MAT-S420M-Y,yield strength,420,MPa,thickness <=16 mm,EN 10025-4,minimum
+STEEL,MAT-S420M-T,tensile strength,520-680,MPa,thickness <=16 mm,EN 10025-4,minimum range
+STEEL,MAT-S420M-A,elongation,19,%,thickness <=16 mm,EN 10025-4,minimum
+STEEL,MAT-S420M-CVN,Charpy V-notch energy,40,J,test temperature -20 C,EN 10025-4,quality class minimum; project may require 40 J
+STEEL,DCT-RATIO,yield-to-tensile ratio limit,1.20,minimum Rm/ReH,seismic and typhoon zones,EN-2026-05,accept >=1.20; verify per heat
+STEEL,BOLT-88,bolt proof and tensile stress,580 / 800,MPa,class 8.8,ISO 898-1,galvanized; lubricated threads
+STEEL,BOLT-109,bolt proof and tensile stress,830 / 1040,MPa,class 10.9,ISO 898-1,galvanized; controlled tightening
+STEEL,BOLT-A325,bolt proof and tensile stress,635 / 825,MPa,ASTM F3125 A325,ASTM F3125,typical minimum
+STEEL,BOLT-A490,bolt proof and tensile stress,825 / 1040,MPa,ASTM F3125 A490,ASTM F3125,typical minimum
+STEEL,BOLT-K,nut factor K,0.18-0.22,factor,lubricated galvanized threads,EN-2026-05,torque T = K F d; scatter is large
+SURVEY,SV-LEG,member leg width,+/-2,mm,replacement tower survey,caliper,sample every member type
+SURVEY,SV-THK,member thickness,+/-0.5,mm,replacement tower survey,caliper or ultrasonic,multiple readings if corroded
+SURVEY,SV-BOLT,bolt diameter,+/-0.5,mm,replacement tower survey,caliper,record grade marking
+SURVEY,SV-HOLE,hole spacing centre-to-centre,+/-2,mm,replacement tower survey,template or caliper,critical at stub and conductor attachments
+SURVEY,SV-DIAG,panel diagonal,+/-5,mm,replacement tower survey,tape,detects racking
+SURVEY,SV-H,tower height,+/-20,mm,replacement tower survey,total station,conductor sag depends on it
+SURVEY,SV-ROOT,root spread,+/-10,mm,replacement tower survey,tape or total station,foundation interface
+SURVEY,SV-STUB-P,stub bolt projection,+/-10,mm,replacement tower survey,tape,determines base plate
+SURVEY,SV-STUB-XY,stub bolt pattern,+/-2,mm,replacement tower survey,physical template,most important interface
+SURVEY,SV-COND,conductor attachment elevation,+/-20,mm,replacement tower survey,total station,phase spacing and clearance
+SURVEY,SV-ARM,crossarm length,+/-5,mm,replacement tower survey,tape,phase spacing
+SURVEY,SV-STR,member straightness,L/1000 max 5,mm,replacement tower survey,straightedge,buckling capacity
+SURVEY,SV-TWIST,trial assembly twist,1.5 per metre max 15,mm,replacement tower survey,plumb line or total station,over height
+SURVEY,SV-CLEAR,bolt hole clearance,1.5-2.0,mm,replacement tower survey,design,ASCE 10-15 uses 1/16 in reference
